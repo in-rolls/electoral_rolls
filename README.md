@@ -122,6 +122,8 @@ Later scrapes each have their own repository, named `electoral_rolls_<state>_<ye
 
 The scripts are provided under the [MIT license](https://opensource.org/licenses/MIT). 
 
+<!-- adjacent:start -->
+
 ## 🔗 Adjacent Repositories
 
 - [in-rolls/electoral_rolls_up_2023](https://github.com/in-rolls/electoral_rolls_up_2023) — Uttar Pradesh Electoral Rolls 2023
@@ -129,3 +131,5 @@ The scripts are provided under the [MIT license](https://opensource.org/licenses
 - [in-rolls/electoral_rolls_parse_searchable](https://github.com/in-rolls/electoral_rolls_parse_searchable) — Parse Searchable Electoral Rolls
 - [in-rolls/electoral_rolls_ocr_google_vision](https://github.com/in-rolls/electoral_rolls_ocr_google_vision) — Using Google Vision API to Get Text From (Unreadable) Electoral Rolls
 - [in-rolls/electoral_rolls_parse_unsearchable](https://github.com/in-rolls/electoral_rolls_parse_unsearchable) — Parse Unsearchable Electoral Rolls
+
+<!-- adjacent:end -->
