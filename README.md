@@ -59,7 +59,7 @@ Gaurav Sood and Atul Dhingra. 2018. Indian Electoral Rolls PDF Corpus. https://d
 | [Arunachal Pradesh](arunachal/)          | 2017    | English                  |
 | [Assam](assam/)                          | 2018    | Bengali                  |
 | [Bihar*](bihar/)                         | 2017    | Hindi                    |
-| [Chattisgarh](chattisgarh/)--- Not reachable | --      | --                       |
+| Chhattisgarh (portal not reachable in 2017--18) | --      | --                       |
 | [Chandigarh](chandigarh/)                | 2018    | Hindi                    |
 | [Dadra & Nagar Haveli](dadra/)           | 2017    | Gujarati, English        |
 | [Daman & Diu](daman/)                    | 2017    | Gujarati, English        |
@@ -70,9 +70,9 @@ Gaurav Sood and Atul Dhingra. 2018. Indian Electoral Rolls PDF Corpus. https://d
 | [Jammu & Kashmir](jammu_kashmir/)        | 2018    | Hindi, English, and Urdu |
 | [Jharkhand](jharkhand/)                  | 2018    | Hindi                    |
 | [Lakshadweep](lakshadweep/)              | 2017    | Malayalam                |
-| [Karnataka](karnatka/)                   | 2018    | Kannada                  |
+| [Karnataka](karnataka/)                   | 2018    | Kannada                  |
 | [Kerala](kerala/)                        | 2018    | Malayalam, English       |
-| [Madhya Pradesh](mp/)                    | 2017    | Hindi                    |
+| [Madhya Pradesh](madhya_pradesh/)                    | 2017    | Hindi                    |
 | [Maharashtra](maharashtra/)              | 2018    | Marathi                  |
 | [Manipur](manipur/)                      | 2018    | Manipuri, English        |
 | [Meghalaya](meghalaya/)                  | 2018    | English                  |
@@ -84,10 +84,10 @@ Gaurav Sood and Atul Dhingra. 2018. Indian Electoral Rolls PDF Corpus. https://d
 | [Puducherry](puducherry/)                | 2018    | Tamil, English           |
 | [Rajasthan](rajasthan/)                  | 2014    | Hindi                    |
 | [Sikkim](sikkim/)                        | 2018    | English                  |
-| [Tamil Nadu](tn/)                        | 2018    | Tamil                    |
+| [Tamil Nadu](tamil_nadu/)                        | 2018    | Tamil                    |
 | [Telangana](telangana/)                  | 2017    | Telugu                   |
 | [Tripura](tripura/)                      | 2018    | Bengali                  |
-| [Uttar Pradesh](up/)                     | 2018    | Hindi                    |
+| [Uttar Pradesh](UP/)                     | 2018    | Hindi                    |
 | [Uttarakhand](uttarakhand/)              | 2017    | Hindi                    |
 | [West Bengal](west_bengal/)                       | 2018    | Bengali                   |
 
