@@ -5,7 +5,9 @@
 - Year = Electoral Roll 2025 (final rolls, as of 01/01/2025)
 - Scope = **final rolls only**, both languages: **English** (all 60 ACs) and **Manipuri**
   (ACs 1–40 only; ACs 41–60 are published in English only on the site)
-- Total expected files ≈ **4,500** (~2,973 English + ~1,544 Manipuri)
+- The published manifest marks 4,541 files as done (2,955 English and 1,586 Manipuri).
+  Only nine rows report a page count. Earlier runs could skip valid existing files
+  without recording their page counts. Treat the 4,532 blanks as unknown.
 
 This is a **separate scraper** from the older `../manipur.py`, which targets the defunct
 2018 site `www.ceomanipur.nic.in/ElectoralRolls.html`.
