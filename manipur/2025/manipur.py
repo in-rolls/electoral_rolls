@@ -552,7 +552,9 @@ def main():
     # Mark already-present valid files as done before writing the baseline manifest.
     for t in tasks:
         dest = os.path.join(outdir_for(t["lang"]), t["filename"])
-        if os.path.exists(dest) and pdf_page_count(dest) > 0:
+        pages = pdf_page_count(dest) if os.path.exists(dest) else 0
+        if pages > 0:
+            t["pages"] = pages
             t["status"] = "done"
             t["compressed_bytes"] = os.path.getsize(dest)
     write_manifest(tasks)

@@ -1,14 +1,21 @@
 ## Karnataka Electoral Rolls
 
-We have 48,412 files for 2018, 46,552 files for 2017, 46,550 for 2016, and 46,551 for 2015. 
+Each row identifies one assembly constituency and part. The CSVs list the following counts.
 
-For files that we couldn't fetch (that end in a 404), the `filename` column in the respective CSV (links below) has a NULL. For 2017, we were able to fetch all the files. For 2015 and 2018, we couldn't fetch one file each. And for 2016, we couldn't fetch two files.
+| Year | Parts | Distinct PDF filenames | Literal `null` |
+| --- | ---: | ---: | ---: |
+| 2015 | 46,549 | 46,548 | 1 |
+| 2016 | 46,549 | 46,547 | 2 |
+| 2017 | 46,549 | 46,549 | 0 |
+| 2018 | 48,409 | 48,408 | 1 |
+
+Earlier file totals exceeded these filename counts by three each year. The CSVs alone cannot establish how many readable PDFs are in storage. The 2015 header now follows the same column order as the other years. All data rows are unchanged.
 
 ### Scripts
 
 For each of the years 2015--2018, we wrote a python script (the scripts don't differ by much) that did two things:
 
-1. Created a CSV file (encoded in UTF-8) with the following columns: `district_no, district_name, ac_no, ac_name, part_no, polling_station_name, filename`. The filename for files that 404 are missing. 
+1. Created a CSV file (encoded in UTF-8) with the following columns: `district_no, district_name, ac_no, ac_name, part_no, polling_station_name, filename`. The scripts write `null` for a non-200 response. A filename means a file already existed or a response with status 200 was saved. The scripts do not check PDF contents.
 
 2. Downloaded all the PDFs to a local folder `karnataka_20XX`
 

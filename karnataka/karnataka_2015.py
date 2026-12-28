@@ -113,7 +113,7 @@ class KarnatakaScraper:
 
     def WriteHeader(self):
         # set headers
-        header_info = {
+        header_info = [
             'district_no',
             'district_name',
             'ac_no',
@@ -121,22 +121,20 @@ class KarnatakaScraper:
             'part_no',
             'polling_station_name',
             'filename'
-        }
+        ]
 
-        # write header into output csv file
-        writer = csv.writer(open(OUTPUT_FILE, 'w'), delimiter=',', lineterminator='\n')
-        writer.writerow(header_info)
+        with open(OUTPUT_FILE, 'w', encoding='utf-8', newline='') as out:
+            csv.writer(out, lineterminator='\n').writerow(header_info)
 
     def WriteData(self, data):
-        # write data into output csv file
-        writer = csv.writer(open(OUTPUT_FILE, 'a', encoding='utf-8'), delimiter=',', lineterminator='\n')
-        writer.writerow(data)
+        with open(OUTPUT_FILE, 'a', encoding='utf-8', newline='') as out:
+            csv.writer(out, lineterminator='\n').writerow(data)
 
     def DownloadPdfFile(self, download_url, filename):
         print('downloading %s' % (filename))
-        if os.path.isfile(filename) == True:
+        if os.path.isfile(filename):
             print('this file already downloaded.')
-            return
+            return True
 
         # set url
         url = download_url
@@ -145,11 +143,14 @@ class KarnatakaScraper:
         ret = self.session.get(url, stream=True)
 
         if ret.status_code == 200:
+            os.makedirs(PDF_FOLDER, exist_ok=True)
             with open(filename, 'wb') as f:
                 f.write(ret.content)
             print('success to download %s' % (filename))
+            return True
         else:
             print('fail to get pdf file: %s' % (download_url))
+            return False
 
     def Start(self,
               start_district='',
@@ -203,7 +204,9 @@ class KarnatakaScraper:
                         str('{0:03d}'.format(int(ac['no']))),
                         file_name
                     )
-                    self.DownloadPdfFile(draft_roll_pdf_url, PDF_FOLDER + file_name)
+                    saved = self.DownloadPdfFile(
+                        draft_roll_pdf_url, PDF_FOLDER + file_name
+                    )
 
                     # write data into output csv file
                     data = []
@@ -213,7 +216,7 @@ class KarnatakaScraper:
                     data.append(ac['name'])
                     data.append(ps['no'])
                     data.append(ps['name'])
-                    data.append(file_name)
+                    data.append(file_name if saved else 'null')
                     self.WriteData(data)
 
             #         break
